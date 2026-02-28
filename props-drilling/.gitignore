@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
+=======
+node_modules/
+>>>>>>> b98e76162a3f41db879a7d2d94f4c258101b3803

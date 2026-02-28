@@ -1,0 +1,22 @@
+
+
+.navbar{
+  display: flex;
+  background-color: lightgreen;
+  justify-content: space-between;
+   padding: 20px 30px;
+}
+.nav2{
+  display: flex;
+  gap: 30px;
+}
+.button{
+  cursor: pointer;
+  border-radius: 20px;
+  background-color: black;
+  color: azure;
+
+}
+/* .button:active{
+  scale: -90;
+} */
